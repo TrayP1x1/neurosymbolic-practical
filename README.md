@@ -1,8 +1,5 @@
-# Neurosymbolic Learning Practical: hyponymy with LNN / LTN
+# Neurosymbolic Practical
 
-```bash
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
-```
-Work in `Practical_Notebook.ipynb` (VS Code kernel: `.venv`). CPU is fine, except Part 3b
-(transitivity), which is much faster on Colab's T4: uncomment the Colab cell at the top there.
+Local: `source .venv/bin/activate`, kernel `.venv`.
+T4: Select Kernel → Colab → New Colab Server → T4 GPU → Run All (cell 3 clones repo + installs packages).
+New data files must be pushed before a Colab run can use them.
